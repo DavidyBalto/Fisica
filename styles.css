@@ -1,0 +1,212 @@
+::after, ::before{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  color-scheme: light dark;
+}
+
+input{
+  box-sizing: border-box;
+  width: 100%;
+  height: 30px;
+  border: 1px solid white;
+  font-size: 20px;
+
+}
+
+
+ul{
+  list-style: none;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+body{
+    background-color: rgb(66, 115, 174);
+    box-sizing: border-box;
+    display: flex;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-self: center;
+}
+
+.titulo{
+  width:90%;
+  margin: auto;
+  position: absolute;
+  text-align: center;
+  align-self: baseline;
+  justify-content: center;
+  
+}
+
+.z{
+  position: absolute;
+  transform: translate3d(-50%, -50%, 0);
+  top: 50%;
+  left: 50%;
+}
+
+.x-list{
+    /*Hacer que sea de izquierda a derecha*/
+    flex-direction: row-reverse;
+    width: 500px;
+    height: 100%;
+    transform: translate3d(0%, 50%, 0);
+    border-top: 1px solid whitesmoke;
+}
+
+.y-list{
+    /*Hacer que sea vertical*/
+    flex-direction: column;
+    width: 100%;
+    height: 500px;
+    left: 50%;
+    border-left: 1px solid whitesmoke;
+}
+
+.container{
+    display: flex;
+    position: relative;
+    height: 400px;
+    width: 400px;
+    margin: auto;    
+    border: 2px solid skyblue;
+    border-radius: 50%;
+}
+
+.puntoMAS{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: red;
+    top: 50%;
+    left: 100%;
+    z-index: 10;
+    transform: translate(-50%, -50%);
+}
+
+.puntoMCU{
+    position: absolute;
+    box-sizing: content-box;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: blue;
+    z-index:10;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%, -50%);
+    transform-origin:0% 0%;
+    
+}
+
+.menu{
+  align-content: center;
+  justify-items: center;
+  align-self: start;
+  padding: 20px;
+  margin-top: 20px;
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 3fr 1fr;
+  /*grid-template-areas: "angulo radio" "botonA botonA" "tiempo tiempo";
+  */gap: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+  height: 200px;
+  font-size: 20px;
+}
+
+.boton{
+  background-color: rgb(15, 52, 162);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100px;
+}
+
+.posicion{
+  justify-self:center;
+
+  background-color: green;
+  /*hacer que ocue dos columnas*/
+  grid-row: 2fr;
+
+}
+
+.detalles{
+  display: grid;
+  position: absolute;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+  top: 48%;
+  left: 50%;
+  width: 500px;
+  justify-items: center;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+}
+
+.detalles p{
+  font-size: 15px;
+  margin: 0;
+}
+
+.detalles p:nth-child(1){
+  justify-self: left;
+}
+.detalles p:nth-child(4){
+  justify-self: left;
+}
+
+.detalles p:nth-child(3){
+  justify-self: right;
+}
+.detalles p:nth-child(6){
+  justify-self: right;
+}
+
+
+.coordenadas{
+  position: absolute;
+  margin-left: 15px ;
+  z-index: 10;
+  transform: translate(0%, -50%);
+  top: 50%;
+  left: 0%;
+  width: 300px;
+  margin-left: 20px;
+
+}
+
+.union{
+  position: absolute;
+  width: 1px;
+  height: 0px;
+  border-left: 2px dashed red;
+  z-index: 9;
+  transform: translate(-50%, 0%);
+  top: 50%;
+  left: 50%;
+  translate: 200px 0%;
+}

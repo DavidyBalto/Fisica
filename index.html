@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="titulo"><h1>Movimiento Armonico Simple (MAS)</h1></div>
+    <div class="menu">
+      <p>Angulo inicial (grados)</p>
+      <input type="number" class="input angulo" placeholder="Unidad: grados" id="angulo">
+      <p>Radio circunferencia</p>
+      <input type="number" class="input radio" placeholder="Unidad: m/cm..." id="radio">
+      <button class="boton posicion" onclick="posicionarPunto()" id="botonB">Posicionar</button>
+      <p>Velocidad angular pi/rad</p>
+      <input type="number" class="input velocidad" placeholder="Unidad: rad" id="velocidad">
+      <button class="boton inicio" onclick="iniciarAnimacion()" id="botonA">Animar</button>
+    </div>
+
+    <div class="z">
+      <ul class="y-list" id="y-list">
+      </ul>
+    </div>
+    <div class="z">
+      <ul class="x-list" id="x-list">
+
+      </ul>
+    </div>
+    <article class="detalles">
+      <p>V = 0</p>
+      <p>V max</p>
+      <p>V = 0</p>
+      <p>A max</p>
+      <p>A = 0</p>
+      <p>A max</p>
+    </article>
+    <div class="container">
+      <div class="puntoMCU" id="puntoMCU"></div>
+      <div class="puntoMAS" id="puntoMAS"></div>
+    </div>
+    
+    <div class="coordenadas">
+      <p>Posicion MCU (azul):</p>
+      <p id="posicionMCU">0</p>
+      <p>Posicion MAS (rojo):</p>
+      <p id="posicionMAS">0</p>
+      <p id="tiempo">Tiempo: </p>
+    </div>
+    
+    <div class="union" id="union">
+      
+    </div>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="logic.js"></script>
+</body> 
+</html>
